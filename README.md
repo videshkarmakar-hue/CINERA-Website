@@ -1,2 +1,2 @@
-# CINERA-Website
+# CINÉRA-Website
 CINERA Website
