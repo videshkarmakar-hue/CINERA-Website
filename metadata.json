@@ -1,0 +1,6 @@
+{
+  "name": "CINÉRA",
+  "description": "Every Story. Every Screen. Endless Entertainment. Movies, Series, Live TV & Sports — Official CINÉRA Android APK Download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
