@@ -4,11 +4,11 @@
 
 - **Production URL:** https://cinera-videsh.vercel.app
 - **Vercel project:** `videsh/cinera.videsh` (`prj_wIcYyBiBJHTUJMDuqIgAPASNRnq7`)
-- **Latest production deployment:** `dpl_HkcUvoCMkrEy6X5VAvLmfftSUFH9`
-  (git auto-deploy from `main`, commit `9f4d6a2`)
-  - https://cineravidesh-efj7a7kus-videsh.vercel.app
-- Earlier CLI deploy of the same commit:
-  https://cineravidesh-7e83e8vwp-videsh.vercel.app
+- Every push to `main` creates a new production deployment; the alias above
+  always points to the latest one. Check `npx vercel ls` for the current ID.
+- Deployments made during this release:
+  - Git auto-deploy of `9f4d6a2`: https://cineravidesh-efj7a7kus-videsh.vercel.app
+  - CLI deploy of the same commit: https://cineravidesh-7e83e8vwp-videsh.vercel.app
 
 ## Deployed changes
 
