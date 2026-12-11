@@ -1,11 +1,11 @@
 export const APK_DOWNLOAD_URL =
-  'https://github.com/videshkarmakar-hue/CINERA/releases/download/v2.0.2.21/cinera-v2.0.2.21.apk';
+  'https://github.com/videshkarmakar-hue/CINERA/releases/download/v2.0.3.1/cinera-v2.0.3.1.apk';
 
 export const APK_META = {
-  version: 'v2.0.2.21',
+  version: 'v2.0.3.1',
   architecture: 'ARM64',
   platform: 'Android',
-  filename: 'cinera-v2.0.2.21.apk',
+  filename: 'cinera-v2.0.3.1.apk',
 } as const;
 
 export interface FeatureItem {
